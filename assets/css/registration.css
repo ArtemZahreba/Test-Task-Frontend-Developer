@@ -1,0 +1,310 @@
+
+/* ==============================
+   REGISTRATION
+============================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+.registration {
+    width: 100%;
+    padding: 80px 20px;
+
+    background-color: #f8f0e9;
+}
+
+.registration__container {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.registration__header {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.registration__label {
+    display: inline-block;
+    margin-bottom: 14px;
+
+    color: #805033;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.registration__title {
+    margin: 0 0 14px;
+
+    color: #352016;
+    font-size: clamp(30px, 4vw, 40px);
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.registration__description {
+    margin: 0;
+
+    color: #65564c;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ==============================
+   FORM
+============================== */
+
+.registration__form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+
+    padding: 35px;
+
+    background-color: #fff;
+    border: 1px solid #eee3d9;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 30px rgba(80, 45, 25, 0.05);
+}
+
+/* Form group */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group > label {
+    color: #352016;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group > label > span {
+    color: #a34b36;
+}
+
+/* Inputs */
+
+.form-group input:not([type="checkbox"]) {
+    width: 100%;
+    height: 52px;
+
+    padding: 0 15px;
+
+    background-color: #fff;
+    border: 1px solid #ded4ca;
+    border-radius: 9px;
+    outline: none;
+
+    color: #352016;
+    font-family: inherit;
+    font-size: 15px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.form-group input:not([type="checkbox"])::placeholder {
+    color: #b0a59c;
+}
+
+.form-group input:not([type="checkbox"]):hover {
+    border-color: #b99a82;
+}
+
+.form-group input:not([type="checkbox"]):focus {
+    border-color: #805033;
+    box-shadow: 0 0 0 3px rgba(128, 80, 51, 0.12);
+}
+
+/* Invalid inputs */
+
+.form-group input:not([type="checkbox"]):user-invalid {
+    border-color: #c45a4a;
+}
+
+/* Phone error */
+
+.form-group__error {
+    display: none;
+
+    color: #bd493b;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.form-group__error.is-visible {
+    display: block;
+}
+
+/* ==============================
+   TERMS CHECKBOX
+============================== */
+
+.form-group--checkbox {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 11px;
+
+    margin-top: 3px;
+}
+
+.form-group--checkbox input {
+    width: 18px;
+    height: 18px;
+    margin: 2px 0 0;
+
+    flex-shrink: 0;
+
+    accent-color: #75472c;
+    cursor: pointer;
+}
+
+.form-group--checkbox label {
+    color: #65564c;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+.form-group--checkbox label a {
+    color: #75472c;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.form-group--checkbox label a:hover {
+    color: #4e2d1c;
+}
+
+.form-group--checkbox label span {
+    color: #a34b36;
+}
+
+/* ==============================
+   SUBMIT BUTTON
+============================== */
+
+.registration__submit {
+    width: 100%;
+    min-height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    background-color: #75472c;
+    color: #fff;
+
+    border: 1px solid #75472c;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.registration__submit:hover {
+    background-color: #5f3722;
+    box-shadow: 0 5px 15px rgba(80, 45, 25, 0.15);
+    transform: translateY(-2px);
+}
+
+.registration__submit:active {
+    transform: scale(0.98);
+}
+
+.registration__submit span {
+    font-size: 22px;
+    font-weight: 400;
+}
+
+/* Note */
+
+.registration__note {
+    margin: -10px 0 0;
+
+    color: #a69a90;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 600px) {
+
+    .registration {
+        padding: 55px 16px;
+    }
+
+    .registration__form {
+        padding: 24px 18px;
+        gap: 19px;
+    }
+
+    .registration__header {
+        margin-bottom: 25px;
+    }
+
+    .registration__title {
+        font-size: 30px;
+    }
+
+    .registration__description {
+        font-size: 14px;
+    }
+
+}
+
+
+/* Keep form fields and the submit button aligned to the same width */
+.registration__form {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    align-items: stretch;
+}
+
+.registration__form > .form-group,
+.registration__form > .registration__submit {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    align-self: stretch;
+    box-sizing: border-box;
+}
+
+.form-group {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.form-group input:not([type="checkbox"]) {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}

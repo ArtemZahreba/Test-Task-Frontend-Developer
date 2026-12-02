@@ -1,0 +1,299 @@
+
+/* ==============================
+   DELIVERY
+============================== */
+
+.delivery {
+    width: 100%;
+    padding: 80px 20px;
+    background-color: #f8f0e9;
+}
+
+.delivery[hidden] {
+    display: none !important;
+}
+
+.delivery__container {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* Header */
+
+.delivery__header {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.delivery__label {
+    display: inline-block;
+    margin-bottom: 14px;
+
+    color: #805033;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.delivery__title {
+    margin: 0 0 14px;
+
+    color: #352016;
+    font-size: clamp(30px, 4vw, 40px);
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.delivery__description {
+    margin: 0;
+
+    color: #65564c;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Form */
+
+.delivery__form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    width: 100%;
+    padding: 35px;
+
+    background-color: #fff;
+    border: 1px solid #eee3d9;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(80, 45, 25, 0.05);
+}
+
+.delivery__options {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Delivery card */
+
+.delivery-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    width: 100%;
+    min-width: 0;
+    padding: 18px;
+
+    background-color: #fff;
+    border: 1px solid #ded4ca;
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        background-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.delivery-card:hover {
+    border-color: #b99a82;
+    background-color: #fffcf9;
+}
+
+.delivery-card:has(input:checked) {
+    border-color: #75472c;
+    background-color: #fcf7f2;
+    box-shadow: 0 0 0 2px rgba(117, 71, 44, 0.1);
+}
+
+/* Radio */
+
+.delivery-card input[type="radio"] {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+
+    margin: 0;
+
+    accent-color: #75472c;
+    cursor: pointer;
+}
+
+/* Image placeholder */
+
+.delivery-card__image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+
+    background-color: #f5ebe2;
+    border-radius: 10px;
+
+    font-size: 30px;
+}
+
+/* Information */
+
+.delivery-card__info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.delivery-card__name {
+    color: #352016;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.delivery-card__description {
+    color: #80736a;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Delivery time */
+
+.delivery-card__time {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+
+    flex-shrink: 0;
+
+    color: #75472c;
+    text-align: right;
+}
+
+.delivery-card__time strong {
+    font-size: 20px;
+}
+
+.delivery-card__time small {
+    color: #93867c;
+    font-size: 11px;
+}
+
+/* Continue button */
+
+.delivery__submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    width: 100%;
+    min-height: 54px;
+
+    background-color: #75472c;
+    color: #fff;
+
+    border: 1px solid #75472c;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.delivery__submit span {
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.delivery__submit:hover:not(:disabled) {
+    background-color: #5f3722;
+    transform: translateY(-2px);
+}
+
+.delivery__submit:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.delivery__submit:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .delivery {
+        padding: 55px 16px;
+    }
+
+    .delivery__form {
+        padding: 22px 16px;
+        gap: 20px;
+    }
+
+    .delivery__header {
+        margin-bottom: 25px;
+    }
+
+    .delivery__title {
+        font-size: 30px;
+    }
+
+    .delivery-card {
+        gap: 12px;
+        padding: 13px;
+    }
+
+    .delivery-card__image {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+
+    .delivery-card__name {
+        font-size: 14px;
+    }
+
+    .delivery-card__description {
+        font-size: 12px;
+    }
+
+    .delivery-card__time strong {
+        font-size: 17px;
+    }
+
+    .delivery-card__time small {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 380px) {
+    .delivery-card {
+        gap: 9px;
+        padding: 10px;
+    }
+
+    .delivery-card__image {
+        width: 40px;
+        height: 40px;
+        font-size: 21px;
+    }
+
+    .delivery-card__time strong {
+        font-size: 15px;
+    }
+}
