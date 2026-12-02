@@ -69,3 +69,6 @@ sweepstakes-landing/
 - Мобільні телефони (Mobile).
 
 Скріншоти відображення сторінки на різних пристроях будуть розміщені в директорії `screenshots/`.
+
+## Демо
+**[Переглянути готову сторінку](https://artemzahreba.github.io/Test-Task-Frontend-Developer/)**
